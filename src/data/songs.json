@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "NO CHASE",
+    "artist": "Pháo, Richie D. ICY",
+    "src": "/mp3/no-chase.mp3",
+    "cover": "/thumb/no-chase.jpg",
+    "lyric": "Mình cứ không yên lòng, lòng cứ không yên..."
+  },
+  {
+    "id": "2",
+    "title": "4010",
+    "artist": "Dfoxie37 x Amy x Cáo",
+    "src": "/mp3/4010.mp3",
+    "cover": "/thumb/4010.png",
+    "lyric": "..."
+  },
+  {
+    "id": "3",
+    "title": "Người yêu bỏ lỡ",
+    "artist": "告五人 Accusefive",
+    "src": "/mp3/告五人 Accusefive 愛人錯過.mp3",
+    "cover": "/thumb/nguoi-yeu-bo-lo.jpg",
+    "lyric": "..."
+  }
+]
